@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLOOM — запись в студию красоты через MAX</title>
+<meta name="description" content="Кейс BLOOM: от выбора процедуры до напоминания о визите. Интерфейс клиента и рабочее место администратора.">
+<style>
+*{box-sizing:border-box}
+:root{color:#2e2c22;background:#fbf8f2;font:17px/1.6 system-ui,sans-serif}
+body,h1,h2,p,figure{margin:0}
+main,footer{max-width:1320px;margin:auto;padding:0 6%}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{height:92px;border-bottom:1px solid #dfdbd1}
+.brand,h1,h2{font:normal 3rem/1.06 Georgia,serif}
+.brand{font-size:1.75rem;letter-spacing:.13em}
+a{color:#48502e;text-underline-offset:.24em}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:7%;align-items:center;padding:56px 0 74px}
+.kicker{font-size:.77rem;letter-spacing:.16em;text-transform:uppercase;font-weight:650;color:#626c45}
+h1{font-size:clamp(2.4rem,5.1vw,4.35rem);margin:.36em 0;letter-spacing:-.037em}
+p{max-width:55ch;color:#5a564d}
+.hero p{font-size:1.12rem}
+ul{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:14px}
+li{font-size:.88rem;color:#59633d;border-bottom:1px solid #b1b898;padding-bottom:4px}
+.show{background:#e8e9dc;border-radius:48% 48% 22px 22px;display:grid;place-items:center;padding:28px 0}
+.show img{width:63%;max-width:294px;border-radius:27px;border:6px solid #36372d;box-shadow:0 14px 28px #42342524}
+section{padding:52px 0;border-top:1px solid #dfdbd1}
+h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 22px;letter-spacing:-.025em}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;margin-top:32px}
+figure img{display:block;width:100%;border:1px solid #e6e1d7;border-radius:18px}
+figcaption{margin-bottom:14px;font-weight:600;color:#51583a}
+a:focus-visible{outline:3px solid #826404}
+footer{padding-top:28px;padding-bottom:38px;border-top:1px solid #dfdbd1;font-size:.88rem}
+@media(max-width:760px){.hero,.gallery{grid-template-columns:1fr;gap:32px}.hero{padding:32px 0}header{height:72px}.brand{font-size:1.35rem}
+section{padding:34px 0}.show img{max-width:255px}.gallery figure{max-width:390px;margin:auto}.row,footer{align-items:flex-start;flex-direction:column}a{font-size:.92rem}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">BLOOM</span><a href="https://github.com/typonik1/bloom">Исходный код ↗</a></header>
+<div class="hero">
+<div><div class="kicker">Мини-приложение · MAX</div>
+<h1>Запись в студию красоты</h1>
+<p>Клиент выбирает услугу и свободное время прямо в чате. Администратор видит новую запись, а бот напоминает о визите.</p>
+<ul><li>32 услуги</li><li>7 категорий</li><li>45 дней в календаре</li></ul></div>
+<div class="show"><img src="screens/catalog.png" alt="Каталог услуг BLOOM с фотографиями и ценами"></div>
+</div>
+<section>
+<div class="kicker">01 / Для клиента</div><h2>От выбора до подтверждения</h2>
+<p>Занятые часы отмечены красным. Если два человека выберут одно время, система сохранит только одну запись. Дату можно изменить без звонка.</p>
+<div class="gallery">
+<figure><figcaption>Выбор услуги</figcaption><a href="screens/catalog.png"><img src="screens/catalog.png" alt="Поиск и выбор процедуры"></a></figure>
+<figure><figcaption>Свободное время</figcaption><a href="screens/calendar.png"><img src="screens/calendar.png" alt="Календарь с занятыми и свободными часами"></a></figure>
+<figure><figcaption>Проверка записи</figcaption><a href="screens/confirm.png"><img src="screens/confirm.png" alt="Подтверждение записи с телефоном"></a></figure>
+</div></section>
+<section>
+<div class="kicker">02 / Для студии</div><h2>Заявки и связь с клиентами</h2>
+<p>Владелец управляет графиком, закрывает время, меняет прайс и связывается с клиентами. Акции получают только подписавшиеся на новости.</p>
+<div class="gallery">
+<figure><figcaption>Заявка и контакты</figcaption><a href="screens/admin.png"><img src="screens/admin.png" alt="Заявка на тестовом профиле"></a></figure>
+<figure><figcaption>Настройка рассылки</figcaption><a href="screens/compose.png"><img src="screens/compose.png" alt="Выбор картинки и даты отправки"></a></figure>
+<figure><figcaption>Предпросмотр сообщения</figcaption><a href="screens/preview.png"><img src="screens/preview.png" alt="Сообщение с кнопкой записи"></a></figure>
+</div></section>
+</main>
+<footer><span>Интерфейс на тестовых данных. Python · PostgreSQL · JavaScript</span><a href="https://github.com/typonik1/bloom#readme">Как запустить проект ↗</a></footer>
+</body></html>

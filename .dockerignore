@@ -1,0 +1,14 @@
+.git
+.env*
+.data
+.deps
+.venv
+artifacts
+node_modules
+media
+docs
+tests
+*.sqlite*
+*.db
+*.log
+**/__pycache__
